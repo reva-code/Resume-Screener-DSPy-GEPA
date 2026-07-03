@@ -1,0 +1,44 @@
+{
+  "rate.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Rate a resume for a specific job role on a scale of 1 to 5.\n\nRating scale:\n  5 = Excellent fit — candidate has directly relevant skills and strong experience\n  4 = Good fit — candidate meets most requirements with minor gaps\n  3 = Partial fit — some relevant skills but significant gaps in either skills or experience\n  2 = Minimal fit — background is loosely related but largely mismatched\n  1 = Not relevant — candidate's background has no meaningful overlap with the role\n\nBase your rating strictly on skill relevance and years of relevant experience.\nIrrelevant experience in unrelated fields should not count.",
+      "fields": [
+        {
+          "prefix": "Role:",
+          "description": "The job role being evaluated for"
+        },
+        {
+          "prefix": "Required Skills:",
+          "description": "Key skills required for this role"
+        },
+        {
+          "prefix": "Min Years Experience:",
+          "description": "Minimum years of relevant experience required"
+        },
+        {
+          "prefix": "Resume Text:",
+          "description": "The candidate's resume text"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "Step-by-step analysis: (1) list skills found in the resume that match required skills, (2) estimate years of relevant experience, (3) identify gaps, (4) justify your final rating"
+        },
+        {
+          "prefix": "Rating:",
+          "description": "A single integer from 1 to 5, nothing else"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.10",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

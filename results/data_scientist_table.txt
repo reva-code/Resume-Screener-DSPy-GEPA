@@ -1,0 +1,30 @@
+====================================================================
+  Role: Data Scientist
+  Run : 2026-06-24 14:30:15
+====================================================================
+  #   Category               Manual Before  After          
+  --------------------------------------------------------------
+  1   Java Developer              2      2      2  = same
+  2   Java Developer              2      1      1  = same
+  3   Data Science                5      4      4  = same
+  4   Data Science                5      4      4  = same
+  5   PMO                         1      1      1  = same
+  6   PMO                         1      1      1  = same
+  7   DevOps Engineer             2      1      1  = same
+  8   DevOps Engineer             2      1      1  = same
+  9   Web Designing               1      1      1  = same
+  10  Web Designing               1      1      1  = same
+  11  HR                          1      2      2  = same
+  12  HR                          1      1      1  = same
+  13  Sales                       1      1      1  = same
+  14  Sales                       1      2      2  = same
+  15  ETL Developer               4      3      3  = same
+  16  ETL Developer               4      3      3  = same
+  17  Mechanical Engineer         1      1      1  = same
+  18  Mechanical Engineer         1      3      3  = same
+  19  Business Analyst            2      1      1  = same
+  20  Business Analyst            2      2      2  = same
+  --------------------------------------------------------------
+  Mean Absolute Error              0.60   0.60
+  Improvement: +0.0%
+====================================================================

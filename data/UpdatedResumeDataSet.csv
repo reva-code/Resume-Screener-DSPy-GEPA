@@ -1,0 +1,195 @@
+Category,Resume_str
+java_no_cloud,"DANIEL CARTER — Senior Java Backend Developer
+
+Six years building enterprise Java applications for banking. My core stack is Java 17, Spring Boot 3, Spring Security, Hibernate/JPA, Maven, and MySQL. I build REST and SOAP APIs, manage multi-threaded transaction processing, and write integration tests with JUnit and Mockito.
+
+All infrastructure is on-premise — a separate ops team manages our servers. I have never used AWS, GCP, or Azure and hold no cloud certifications. Python is not part of my toolkit; everything I build is Java or Kotlin.
+
+No data science background and no product/people management experience.
+
+Previous: BankingSystems Ltd (2020–2024), FinanceCo Software (2018–2020)
+Education: B.S. Computer Science, 2018"
+java_no_cloud,"OLIVIA FREEMAN — Java Enterprise Engineer
+
+Eight years delivering Java middleware for large insurance platforms. My expertise: Spring Boot, Spring Batch, Spring Integration, Oracle PL/SQL, and JMS messaging. I design multi-tenant transaction systems and write performant stored procedures.
+
+Infrastructure is handled by a dedicated ops team — I have never provisioned or logged into a cloud console (AWS, GCP, Azure). I work entirely in Java with occasional Groovy Gradle scripts. No cloud certifications and no Python in my background.
+
+No machine learning or product management experience.
+
+Previous: InsuranceTech Corp (2020–2024), MidwestSoftware (2016–2020)
+Education: M.S. Software Engineering, 2016"
+python_aws,"MARCUS CHEN — Python Backend Engineer
+
+Five years building Python microservices on AWS. Stack: Python (FastAPI, SQLAlchemy), PostgreSQL on RDS, Redis, Celery, all containerized with Docker and running on AWS ECS. I provision infrastructure with Terraform (EC2, Lambda, S3, CloudFront) and hold the AWS Solutions Architect Associate certification.
+
+I have shipped production services processing millions of daily requests. My code is well-tested (pytest) and follows 12-factor app principles. Python is my primary language — I have used it professionally since my first job.
+
+No data science or product management background.
+
+Previous: CloudScale Inc (2021–2024), WebTech Solutions (2019–2021)
+Education: B.S. Computer Science, 2019"
+python_aws,"PRIYA NAIR — Software Engineer
+
+Four years at a fintech startup building Python APIs on AWS. I own backend services: Python, Django REST Framework, PostgreSQL on RDS, Celery with SQS, all running on AWS ECS. I have written Terraform modules for our VPC, RDS clusters, and ECS services, and built Lambda functions for event-driven workflows.
+
+Python is my primary language. AWS is my home environment — I manage S3 buckets, Secrets Manager, SNS topics, and CloudWatch dashboards daily. All my deployments are cloud-native.
+
+No data science or product management background.
+
+Previous: FinPayments Ltd (2021–2024), SmallStartup (2020–2021)
+Education: B.Tech Computer Science, 2020"
+ml_no_sql,"SOPHIA WALKER — ML Research Engineer
+
+Four years in academic and industrial deep learning research. I implement novel neural architectures in PyTorch, run ablation studies on GPU clusters, and have contributed to two NLP benchmark leaderboards. I work with text and image datasets stored as flat files or HDF5 archives.
+
+I have never used SQL — my data pipeline starts from preprocessed files, not databases. I have never deployed a model to a production API; my output is research notebooks, benchmark results, and internal reports. I am deeply technical in ML theory but have no production engineering experience.
+
+No product management background.
+
+Previous: UniversityAI Lab (2022–2024), ResearchInstitute ML (2020–2022)
+Education: M.S. Machine Learning, 2020"
+ml_no_sql,"JAMES PARK — Computer Vision Engineer
+
+Three years building and training deep learning models for object detection. Tools: Python, PyTorch, OpenCV, Weights & Biases. I have no SQL experience — all my data lives in image directories and YAML configs. I have never built a production-facing model endpoint; my models are evaluated on benchmark datasets and live in research repositories.
+
+I excel at architecture design, training pipeline optimization, and ablation studies. No experience with relational databases, data warehouses, or production deployment.
+
+No product management or business experience.
+
+Previous: VisionAI Research Lab (2022–2024), University Research Group (2020–2022)
+Education: B.S. Electrical Engineering, 2020"
+etl_sql_ml,"ANNA SCHMIDT — Senior Data Pipeline Engineer
+
+Five years building ETL pipelines and data warehouses. Core tools: SQL (PostgreSQL, Redshift), Python, Apache Airflow, and dbt. I design star-schema warehouses, write complex multi-stage SQL transformations, and build data quality validation checks.
+
+Over the past year I have expanded into ML: I built a customer segmentation model in scikit-learn using features from our Redshift warehouse, and a churn prediction model now used by the marketing team. I am not a dedicated ML engineer — my production work is pipelines — but I can execute supervised learning end-to-end.
+
+No product management experience.
+
+Previous: DataWarehouse Co (2020–2024), ConsultFirm Analytics (2019–2020)
+Education: B.S. Information Systems, 2019"
+etl_sql_ml,"KEVIN OKAFOR — Data Engineer
+
+Four years in data engineering. I write SQL every day — complex window functions, query optimization, schema design in BigQuery and Snowflake. Pipeline stack: Python, dbt, Apache Airflow, and Kafka for streaming.
+
+I have been getting into machine learning: I built a logistic regression model to predict lead conversion probability, using cleaned data from our BigQuery warehouse. The model is used in weekly sales reports. I understand scikit-learn, can do feature engineering from SQL-sourced data, and have trained and evaluated several classification models.
+
+No product management experience.
+
+Previous: GrowthPlatform Inc (2021–2024), DataAgency (2020–2021)
+Education: B.S. Computer Science, 2020"
+b2c_pm,"EMILY TORRES — Product Manager, Consumer Mobile
+
+Six years in consumer product management. I own the mobile app experience at two consumer tech companies — my users are individual people downloading apps from the App Store. I manage a roadmap driven by user research, DAU metrics, and A/B experiments. My stakeholders are internal: designers, engineers, and marketing.
+
+I have never sold to or built products for enterprise or business clients. I have no experience with enterprise sales cycles, procurement, multi-year contracts, or B2B customer relationships. My entire career is consumer (B2C).
+
+No software engineering or data science skills.
+
+Previous: ConsumerApp Co (2020–2024), MobileStartup (2018–2020)
+Education: B.A. Psychology, 2018"
+b2c_pm,"LIAM HARRISON — Product Manager, E-Commerce
+
+Five years managing B2C e-commerce products for a major retailer. I own the checkout and payments experience — my customers are consumers buying online. I run A/B tests, analyze conversion funnels, and work with engineering to ship features. My decisions are driven by consumer behavior data and UX research.
+
+I have no B2B experience — I have never managed an enterprise product, worked with business buyers, negotiated enterprise contracts, or done sales-cycle-oriented product management. All my work is consumer-facing.
+
+No software engineering or data science background.
+
+Previous: RetailGiant E-Commerce (2021–2024), DTC Startup (2019–2021)
+Education: B.S. Business Administration, 2019"
+b2b_pm,"RACHEL COHEN — Senior Product Manager, B2B SaaS
+
+Six years in enterprise B2B product management at two SaaS startups. I own the enterprise features roadmap at a 70-person company. Every feature is shaped by discovery calls with enterprise buyers, close collaboration with account executives and customer success, and navigating stakeholder environments — legal, security, and procurement.
+
+I run quarterly business reviews with our top 20 accounts, facilitate alignment across 8+ internal teams, and have directly influenced $4.2M ARR. I led a product from $0 to $4M ARR over three years. My entire background is B2B — I have never built consumer products.
+
+No software engineering background.
+
+Previous: EnterpriseSaaS Co (2021–2024), B2BSoftware Inc (2018–2021)
+Education: B.A. Business Management, 2018"
+b2b_pm,"NOAH WASHINGTON — Product Manager, Enterprise Software
+
+Five years at a fast-growing B2B startup. I coordinate across sales, customer success, engineering, and executive stakeholders to build features that close deals and reduce churn. I run stakeholder workshops with enterprise clients, facilitate alignment across 8 internal teams, and own a roadmap tied to $3M ARR.
+
+I am experienced in enterprise procurement cycles, security reviews, and multi-year contract negotiations from the product side. I have led a zero-to-one feature for a new market segment from first customer call to GA. Everything I have done is B2B.
+
+Previous: EnterpriseTools Inc (2020–2024), B2BPlatform (2019–2020)
+Education: M.B.A. Entrepreneurship, 2019"
+python_no_cloud,"ISABEL SANTOS — Python Backend Developer
+
+Four years writing Python for backend services. I build REST APIs with FastAPI, manage PostgreSQL databases with SQLAlchemy, write Celery workers for async jobs, and test with pytest. My Python code is clean, well-structured, and well-tested.
+
+I work in an on-premise environment — my company has never adopted cloud infrastructure. I hand off Docker containers to a DevOps team but have never had AWS, GCP, or Azure console access. No cloud certifications and no cloud deployment experience.
+
+No data science, ML, or product management experience.
+
+Previous: TechAgency (2021–2024), LocalStartup (2020–2021)
+Education: B.S. Computer Science, 2020"
+python_no_cloud,"ALEX RIVERA — Backend Python Engineer
+
+Three years of Python development in a traditional on-premise environment. I build internal tools and APIs using Flask, SQLAlchemy, and PostgreSQL. The company runs its own servers — there are no cloud services in our stack.
+
+I have never provisioned infrastructure on AWS, GCP, or Azure and have zero cloud experience of any kind. I am a solid Python developer — clean code, async programming (asyncio), good test coverage. My gap is entirely cloud.
+
+No data science or product management experience.
+
+Previous: TraditionalCorp IT (2021–2024)
+Education: B.S. Software Engineering, 2021"
+ds_sql_prod,"SARAH NGUYEN — Data Scientist
+
+Five years doing data science in production environments. I write SQL daily — I own feature engineering pipelines in PostgreSQL, design data marts for ML training, and validate data quality at source. My models run in production: a pricing recommendation engine serving 50,000 predictions/day, a customer LTV model integrated into our CRM, and a demand forecasting model that reduced inventory costs by 18%.
+
+I work with Python (pandas, scikit-learn, XGBoost, LightGBM), monitor model drift with Evidently, and retrain on a schedule using Airflow. I deploy my own models behind REST APIs using FastAPI.
+
+No product management background.
+
+Previous: CommerceCo Analytics (2021–2024), DataScience Team (2019–2021)
+Education: M.S. Statistics, 2019"
+ds_sql_prod,"VICTOR OSEI — ML Engineer / Data Scientist
+
+Four years in production machine learning. I write SQL to extract training data from our Redshift warehouse, engineer features using Python and dbt, and build models with scikit-learn and XGBoost. I have shipped 5 models to production, including a real-time fraud detection system running on every transaction and a recommendation engine serving 200,000 daily users.
+
+I deploy models behind FastAPI endpoints, monitor model health with custom dashboards, and own retraining pipelines with Airflow. I combine SQL fluency with production engineering discipline.
+
+No product management background.
+
+Previous: FintechData Corp (2021–2024), AnalyticsFirm (2020–2021)
+Education: B.S. Statistics + Computer Science, 2020"
+tech_pm_no_b2b,"CHRISTOPHER LEE — Technical Product Manager
+
+Four years as a PM with a software engineering background. I write detailed technical specs, work with engineers on architecture decisions, and review PRs. I manage a developer tools product used by our internal engineering teams.
+
+My product is internal — stakeholders are engineering managers and developers, not external business clients. I have no enterprise sales experience, no B2B customer relationships, and have never worked on an externally sold product. I am deeply technical but entirely internal-facing.
+
+Previous: DevToolsCo (2021–2024)
+Education: B.S. Computer Science, 2020"
+tech_pm_no_b2b,"MEGAN FORD — Product Manager, Internal Platforms
+
+Three years as a PM for internal engineering infrastructure. I define requirements, write PRDs, run sprint planning, and coordinate delivery. My product is an internal developer platform used by 200 engineers at my company.
+
+I have no external-facing product experience. I have never been in a call with a business buyer, never navigated enterprise procurement, and have no B2B stakeholder management experience. My stakeholders are entirely internal. No background in sales-driven or revenue-tied product management.
+
+Previous: LargeCorp Internal Tools (2022–2024), AnotherCorp Engineering (2021–2022)
+Education: B.S. Information Science, 2021"
+devops_py_aws,"RYAN PATEL — Senior Platform Engineer / DevOps
+
+Five years in cloud infrastructure and platform engineering. I manage AWS environments — EC2, ECS, RDS, Lambda, CloudFront, Route53 — and provision everything with Terraform. I write Python scripts for automation: deployment pipelines, Lambda functions, internal operational tooling.
+
+My Python is strong but limited to infrastructure automation — I do not build application features or business logic. I own CI/CD pipelines (GitHub Actions), Kubernetes clusters, and oncall runbooks. Platform engineer, not application developer.
+
+No data science or product management background.
+
+Previous: CloudInfra Co (2020–2024), WebHostingBiz (2019–2020)
+Education: B.S. Computer Engineering, 2019"
+devops_py_aws,"NINA BROOKS — Site Reliability Engineer
+
+Four years in SRE — I keep distributed systems running. Python scripting and AWS are my daily tools: I automate operational tasks with Python, manage infrastructure on AWS (EC2, ECS, RDS, S3), and build observability tooling with Prometheus and Grafana.
+
+My code is operational: deployment scripts, alerting rules, chaos engineering tools. I do not write business logic or user-facing features. Python is central to my SRE work — I write substantial automation code every week. All deployments are on AWS.
+
+No data science or product management background.
+
+Previous: ScaleTech (2021–2024), MediaCo (2020–2021)
+Education: B.S. Information Systems, 2020"

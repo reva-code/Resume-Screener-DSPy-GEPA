@@ -1,0 +1,21 @@
+#,category,manual,before,after,before_error,after_error,improved
+1,Java Developer,2,1,1,1,1,same
+2,Java Developer,2,2,2,0,0,same
+3,Data Science,3,2,2,1,1,same
+4,Data Science,3,3,3,0,0,same
+5,PMO,3,2,2,1,1,same
+6,PMO,3,2,2,1,1,same
+7,DevOps Engineer,1,1,1,0,0,same
+8,DevOps Engineer,1,2,2,1,1,same
+9,Web Designing,2,3,3,1,1,same
+10,Web Designing,2,2,2,0,0,same
+11,HR,2,3,3,1,1,same
+12,HR,2,1,1,1,1,same
+13,Sales,3,4,4,1,1,same
+14,Sales,3,3,3,0,0,same
+15,ETL Developer,1,2,2,1,1,same
+16,ETL Developer,1,2,2,1,1,same
+17,Mechanical Engineer,1,2,2,1,1,same
+18,Mechanical Engineer,1,1,1,0,0,same
+19,Business Analyst,4,4,4,0,0,same
+20,Business Analyst,4,4,4,0,0,same

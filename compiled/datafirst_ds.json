@@ -1,0 +1,36 @@
+{
+  "rate.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Rate a job candidate's resume suitability for the given position on a scale of 1 to 5.\n\nRating scale:\n  5 = Excellent fit — candidate meets all requirements with strong relevant experience\n  4 = Good fit — candidate meets most requirements with minor gaps\n  3 = Partial fit — some relevant skills but notable gaps\n  2 = Weak fit — background is loosely related but largely mismatched\n  1 = Not suitable — candidate's background has no meaningful overlap with this role\n\nBase your rating on how well the candidate's skills and experience match\nwhat this specific company and role requires.",
+      "fields": [
+        {
+          "prefix": "Company And Role:",
+          "description": "The company and role being hired for"
+        },
+        {
+          "prefix": "Resume Text:",
+          "description": "The candidate's resume"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "Step-by-step analysis: (1) identify the candidate's key skills and background, (2) assess how well they match this specific role and company, (3) identify any gaps or disqualifying factors, (4) justify the final rating"
+        },
+        {
+          "prefix": "Rating:",
+          "description": "A single integer from 1 to 5, nothing else"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.10",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

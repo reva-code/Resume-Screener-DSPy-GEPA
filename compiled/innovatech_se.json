@@ -1,0 +1,36 @@
+{
+  "rate.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Rate the candidate's resume for the given Software Engineer position at a cloud-native startup, with a score from 1 to 5, considering the following key factors:\n\n1. **Relevant Technical Skills**: Assess the candidate's technical skills, focusing on programming languages (especially Python), experience with cloud platforms (AWS, GCP, Azure), and familiarity with distributed backend systems. A strong candidate should have hands-on experience with these technologies.\n\n2. **Matching Role and Company**: Evaluate how well the candidate's experience and skills align with the specific role of a Software Engineer at a cloud-native startup. Consider the company's focus on building distributed backend systems and the importance of cloud computing experience.\n\n3. **Gaps or Disqualifying Factors**: Identify significant gaps or disqualifying factors in the candidate's experience or skills. For example, a lack of experience with cloud platforms, insufficient programming skills (particularly in Python), or no background in building distributed systems are major drawbacks. Additionally, candidates with no experience in software engineering but rather in data science, product management, or unrelated fields should be considered less qualified.\n\n4. **Domain Knowledge**: Recognize that the role requires specific domain knowledge, including but not limited to:\n   - Cloud computing (AWS, GCP, Azure)\n   - Distributed backend systems\n   - Python programming\n   - Experience with Agile development methodologies and version control systems like Git\n\n5. **Rating Justification**: Justify the final rating based on the candidate's overall fit for the role. A candidate with direct experience in software engineering, particularly in cloud-native technologies and distributed systems, should score higher. Those lacking critical skills or experience should receive lower ratings.\n\nWhen rating, consider the following general guidelines:\n- **5/5**: The candidate has a strong background in software engineering, with relevant experience in cloud computing, distributed backend systems, and proficiency in required programming languages (especially Python).\n- **3/5**: The candidate shows some promise but lacks critical skills or experience. They may have a strong foundation in software engineering but need development in areas specific to the company's needs (e.g., cloud experience).\n- **1-2/5**: The candidate does not meet the core requirements for the role, lacking essential skills in software engineering, cloud computing, or distributed systems, or they have a background unrelated to software engineering.\n\nUse these guidelines and considerations to evaluate the candidate's resume and provide an accurate rating.",
+      "fields": [
+        {
+          "prefix": "Company And Role:",
+          "description": "The company and role being hired for"
+        },
+        {
+          "prefix": "Resume Text:",
+          "description": "The candidate's resume"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "Step-by-step analysis: (1) identify the candidate's key skills and background, (2) assess how well they match this specific role and company, (3) identify any gaps or disqualifying factors, (4) justify the final rating"
+        },
+        {
+          "prefix": "Rating:",
+          "description": "A single integer from 1 to 5, nothing else"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.10",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+======================================================================
+  Company/Role : InnovateTech — Software Engineer
+  Run          : 2026-06-25 14:42:09
+======================================================================
+  #   Scenario                 Manual Before  After          
+  ----------------------------------------------------------------
+  1   Java dev, no cloud            2      3      4  ✗ worse
+  2   Java dev, no cloud            2      4      2  ✓ better
+  3   Python dev + AWS              5      4      5  ✓ better
+  4   Python dev + AWS              5      4      5  ✓ better
+  5   ML researcher, no SQL         1      4      2  ✓ better
+  6   ML researcher, no SQL         1      4      2  ✓ better
+  7   ETL dev, SQL + some ML        2      5      2  ✓ better
+  8   ETL dev, SQL + some ML        2      4      3  ✓ better
+  9   B2C product manager           1      1      1  = same
+  10  B2C product manager           1      4      2  ✓ better
+  11  B2B PM + stakeholder          1      4      1  ✓ better
+  12  B2B PM + stakeholder          1      2      1  ✓ better
+  13  Python dev, no cloud          3      3      4  ✗ worse
+  14  Python dev, no cloud          3      3      2  ✗ worse
+  15  DS + SQL + prod ML            2      4      4  = same
+  16  DS + SQL + prod ML            2      4      3  ✓ better
+  17  Technical PM, no B2B          2      3      2  ✓ better
+  18  Technical PM, no B2B          2      2      2  = same
+  19  DevOps, Python + AWS          4      3      4  ✓ better
+  20  DevOps, Python + AWS          4      4      4  = same
+  ----------------------------------------------------------------
+  Mean Absolute Error                1.45   0.55
+  Improvement: +62.1%
+======================================================================

@@ -1,0 +1,4 @@
+dspy-ai>=2.5.0
+pandas
+kaggle
+python-dotenv

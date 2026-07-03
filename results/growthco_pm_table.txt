@@ -1,0 +1,30 @@
+======================================================================
+  Company/Role : GrowthCo — Product Manager
+  Run          : 2026-06-25 11:58:22
+======================================================================
+  #   Scenario                 Manual Before  After          
+  ----------------------------------------------------------------
+  1   Java dev, no cloud            1      3      3  = same
+  2   Java dev, no cloud            1      3      3  = same
+  3   Python dev + AWS              1      1      1  = same
+  4   Python dev + AWS              1      3      3  = same
+  5   ML researcher, no SQL         1      3      3  = same
+  6   ML researcher, no SQL         1      4      4  = same
+  7   ETL dev, SQL + some ML        1      1      1  = same
+  8   ETL dev, SQL + some ML        1      1      1  = same
+  9   B2C product manager           2      2      2  = same
+  10  B2C product manager           2      2      2  = same
+  11  B2B PM + stakeholder          5      5      5  = same
+  12  B2B PM + stakeholder          5      5      5  = same
+  13  Python dev, no cloud          1      2      2  = same
+  14  Python dev, no cloud          1      2      2  = same
+  15  DS + SQL + prod ML            1      2      2  = same
+  16  DS + SQL + prod ML            1      3      3  = same
+  17  Technical PM, no B2B          2      3      3  = same
+  18  Technical PM, no B2B          2      1      1  = same
+  19  DevOps, Python + AWS          1      2      2  = same
+  20  DevOps, Python + AWS          1      3      3  = same
+  ----------------------------------------------------------------
+  Mean Absolute Error                1.05   1.05
+  Improvement: +0.0%
+======================================================================
